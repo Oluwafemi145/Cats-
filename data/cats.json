@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Milo",
+    "breed": "Tabby",
+    "age": 12,
+    "gender": "Male",
+    "location": "London",
+    "img": "/images/cat1.jpg",
+    "description": "Playful tabby who loves sunbeams."
+  },
+  {
+    "id": 2,
+    "name": "Luna",
+    "breed": "Siamese",
+    "age": 8,
+    "gender": "Female",
+    "location": "Manchester",
+    "img": "/images/cat2.jpg",
+    "description": "Curious and affectionate Siamese."
+  },
+  {
+    "id": 3,
+    "name": "Oliver",
+    "breed": "Maine Coon",
+    "age": 18,
+    "gender": "Male",
+    "location": "Bristol",
+    "img": "/images/cat3.jpg",
+    "description": "Large and gentle."
+  },
+  {
+    "id": 4,
+    "name": "Bella",
+    "breed": "British Shorthair",
+    "age": 24,
+    "gender": "Female",
+    "location": "Leeds",
+    "img": "/images/cat4.jpg",
+    "description": "Calm and poised."
+  },
+  {
+    "id": 5,
+    "name": "Simba",
+    "breed": "Bengal",
+    "age": 6,
+    "gender": "Male",
+    "location": "Liverpool",
+    "img": "/images/cat5.jpg",
+    "description": "Energetic and playful."
+  },
+  {
+    "id": 6,
+    "name": "Nala",
+    "breed": "Persian",
+    "age": 36,
+    "gender": "Female",
+    "location": "Oxford",
+    "img": "/images/cat6.jpg",
+    "description": "Fluffy companion."
+  }
+]

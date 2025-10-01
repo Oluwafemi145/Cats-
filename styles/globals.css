@@ -1,0 +1,21 @@
+:root{
+  --accent:#6b5dd3; --muted:#666; --bg:#fafafa; --container:1100px;
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#222;line-height:1.5}
+.container{max-width:var(--container);margin:0 auto;padding:24px}
+.header{background:#fff;border-bottom:1px solid #eee;position:sticky;top:0;z-index:10}
+.header .inner{display:flex;align-items:center;justify-content:space-between;padding:16px 24px}
+.brand{color:var(--accent);font-weight:700}
+.nav a{margin-left:14px;color:var(--muted);font-weight:600;text-decoration:none}
+.hero{background:linear-gradient(180deg,#fff,#f7f7ff);padding:40px;border-radius:10px;margin:18px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 10px 30px rgba(20,20,40,0.04);border:1px solid #f0f0f3}
+.card img{width:100%;height:200px;object-fit:cover;display:block}
+.card .body{padding:12px}
+.btn{display:inline-block;padding:8px 12px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700}
+.form-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.input, select, textarea{padding:8px;border-radius:8px;border:1px solid #e8e8ee;width:100%}
+.footer{border-top:1px solid #eee;padding:18px 0;text-align:center;color:var(--muted);font-size:14px}
+@media (max-width:600px){.hero h1{font-size:20px}}

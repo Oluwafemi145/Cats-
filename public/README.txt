@@ -1,0 +1,1 @@
+This folder is for static assets. Replace images here for production.
